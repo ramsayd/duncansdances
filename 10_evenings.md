@@ -13,10 +13,10 @@ permalink: "evenings.html"
     
   <article class="grid_6 center-text padded-bottom">
   <dl>   
-       <dt><strong>Most Fridays, 8 to 10:30</strong></dt>
+       <dt><strong>Most Fridays, 8 to 10:15</strong></dt>
         <BR>
       <dt><strong>No dance on;</strong></dt> 
-              <dt>18th & 25th December</dt>
+              <dt>25th December and</dt>
        <dt>1st January</dt>
           <BR>
           <dt><strong>£7.50 per person</strong></dt>
